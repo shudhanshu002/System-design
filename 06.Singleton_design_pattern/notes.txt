@@ -1,0 +1,8 @@
+The Singleton Pattern is a creational design pattern that ensures:
+
+A class has only one instance throughout the application and provides a global way to access that instance.
+
+The two important parts are:
+
+1. Only one object can exist.
+2. Everyone gets access to that same object.

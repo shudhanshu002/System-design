@@ -1,0 +1,42 @@
+Simple Factory
+
+One factory creates different objects.
+
+Factory
+ ├── Email
+ ├── SMS
+ └── Push
+
+ NotificationFactory.create("email");
+
+Factory Method
+
+Different factory subclasses create different objects.
+
+Factory
+   ↑
+   ├── EmailFactory → Email
+   └── SMSFactory   → SMS
+
+Example:
+
+new EmailFactory().createNotification();
+
+Abstract Factory
+
+One factory creates a family of related objects.
+
+              GUIFactory
+              /        \
+             /          \
+ WindowsFactory        MacFactory
+      |                    |
+      ├── Button           ├── Button
+      └── Checkbox         └── Checkbox
+
+Example:
+
+GUIFactory factory = new WindowsFactory();
+
+factory.createButton();
+factory.createCheckbox();

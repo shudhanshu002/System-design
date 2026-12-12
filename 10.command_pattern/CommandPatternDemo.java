@@ -130,4 +130,4 @@ public class CommandPatternDemo {
         System.out.println("Pressing button 1 again (Fan Off):");
         remote.pressButton(1); // Fan is OFF
     }
-}
+} 
